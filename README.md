@@ -65,7 +65,7 @@
 ### [ideascower.com](https://ideascower.com)
 Satirical "anti-incubator" that uses Google Gemini to roast startup ideas. Dark cyberpunk UI with custom animations. Parody of ideabrowser.com.
 
-### [ShopWell Chrome Extension](https://shopwell-extension.com)
+### [ShopWell Chrome Extension](https://github.com/beausterling/shop-well-extension)
 Privacy-first shopping assistant for people with chronic conditions. Uses Chrome's on-device AI to analyze ingredients and allergens on Amazon/Walmart without sending data to external servers.
 
 ### [MyFutrSelf](https://myfutrself.com)

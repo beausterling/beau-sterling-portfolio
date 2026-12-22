@@ -64,7 +64,7 @@ const Films = () => {
     },
     {
       title: "Liés Ensemble - Short Film",
-      description: "An AI-generated short film for a compeition inside of GenHQ. A love story about a boy who was abandonned at a theme park.",
+      description: "An AI-generated short film for a competition inside of GenHQ. A love story about a boy who was abandoned at a theme park.",
       image: "https://img.youtube.com/vi/J4i_dJcWq3I/maxresdefault.jpg",
       technologies: ["ElevenLabs", "Suno AI", "Kling AI", "Freepik"],
       embedUrl: "https://www.youtube.com/embed/J4i_dJcWq3I",
