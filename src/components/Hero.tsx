@@ -15,12 +15,12 @@ const Hero = () => {
           <h1 className="text-4xl md:text-6xl font-bold mb-4 md:mb-6 opacity-0 animate-fade-in" style={{
           animationDelay: '200ms'
         }}>
-            A <span className="text-neon text-glow-strong">Creative AI Engineer</span>. I Help Startups <span className="text-neon text-glow-strong">Launch</span> And <span className="text-neon text-glow-strong">Grow</span> Their Products
+            I make <span className="text-neon text-glow-strong">films with AI</span> and build the <span className="text-neon text-glow-strong">tools behind them</span>.
           </h1>
           
           <p className="text-lg md:text-xl text-gray-300 mb-8 opacity-0 animate-fade-in" style={{
           animationDelay: '400ms'
-        }}>I build and ship full-stack prototypes <em>fast</em>. I also create films with AI.</p>
+        }}>Open to remote roles in creative technology and applied AI. Also taking freelance projects.</p>
           
           <div className="flex flex-wrap gap-4 opacity-0 animate-fade-in" style={{
           animationDelay: '600ms'
