@@ -31,6 +31,9 @@ const Hero = () => {
             <a href="#contact" className="px-6 py-3 border border-neon text-neon hover:bg-neon/10 transition-all rounded-lg shadow-lg shadow-neon/10">
               Get In Touch
             </a>
+            <a href="https://drive.google.com/file/d/1lREZ2c54M4alXrFkxKlkAj2MCvDwDZSs/view" target="_blank" rel="noopener noreferrer" className="px-6 py-3 border border-neon text-neon hover:bg-neon/10 transition-all rounded-lg shadow-lg shadow-neon/10">
+              Resume
+            </a>
           </div>
         </div>
       </div>
